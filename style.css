@@ -1,0 +1,425 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f7ff;
+    color: #24213b;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #29224c;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #8c55e8;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #504b67;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #8c55e8;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Hero */
+
+.hero {
+    max-width: 1150px;
+    margin: auto;
+    min-height: 490px;
+    padding: 40px 25px 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background:
+        radial-gradient(circle at 10% 20%, #e9ddff, transparent 45%),
+        radial-gradient(circle at 90% 80%, #ffdfed, transparent 45%);
+}
+
+/* Hero Illustration */
+.hero-card {
+    width: 340px;
+    height: 340px;
+    flex-shrink: 0;
+    border-radius: 35px;
+    background: linear-gradient(135deg, #8255e8, #ed76b8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(125, 75, 210, 0.2);
+}
+
+.hero-card-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-align: center;
+}
+
+.hero-card-content h2 {
+    font-size: 35px;
+    color: white;
+    line-height: 1.4;
+}
+
+.hero-card-content p {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.card-icon {
+    font-size: 40px;
+}
+
+.circle {
+    position: absolute;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 230px;
+    height: 230px;
+    top: -100px;
+    right: -60px;
+}
+
+.circle-two {
+    width: 180px;
+    height: 180px;
+    bottom: -80px;
+    left: -60px;
+}
+
+/* General Sections */
+.section {
+    padding: 75px 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-top: 8px;
+}
+
+/* About */
+.about-card,
+.journey-card,
+.contact-card {
+    background: white;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 8px 30px rgba(50,40,100,0.06);
+}
+
+.about-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.about-card > p {
+    color: #6d6880;
+    white-space: pre-line;
+}
+
+.education {
+    display: flex;
+    gap: 18px;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f1ecff;
+}
+
+.education span {
+    font-size: 28px;
+}
+
+.education p {
+    color: #6d6880;
+    font-size: 14px;
+}
+
+/* Hobbies Section */
+
+.hobbies {
+    margin-top: 30px;
+}
+
+.hobbies h3 {
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.hobby-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hobby-list span {
+    padding: 10px 16px;
+    background: #f1ecff;
+    color: #7445c1;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* Skills */
+.skills-section,
+.projects-section {
+    max-width: none;
+    background: #f0edff;
+}
+
+.skills-grid {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 17px;
+    box-shadow: 0 8px 25px rgba(50,40,100,0.06);
+    transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.skill-icon {
+    font-size: 40px;
+}
+
+.skill-card h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.skill-card p {
+    color: #6d6880;
+}
+
+.skill-status,
+.project-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 14px;
+    background: #e9e0ff;
+    color: #7445c1;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Learning Journey */
+.journey-card {
+    max-width: 750px;
+    margin: auto;
+}
+
+.journey-item {
+    display: flex;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+.journey-dot {
+    width: 14px;
+    height: 14px;
+    margin-top: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background: #8952dc;
+    box-shadow: 0 0 0 5px #eee6ff;
+}
+
+.journey-item p {
+    color: #6d6880;
+    margin-top: 5px;
+}
+
+/* Projects */
+.project-card {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    text-align: center;
+    padding: 40px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.project-icon {
+    font-size: 45px;
+}
+
+.project-card h3 {
+    margin: 12px 0;
+}
+
+.project-card p {
+    color: #6d6880;
+}
+
+/* Contact */
+.contact-card {
+    text-align: center;
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-card p {
+    color: #6d6880;
+    margin: 12px 0 25px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-links a {
+    text-decoration: none;
+    background: #8952dc;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #29224c;
+    color: white;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 55px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-card {
+        width: 280px;
+        height: 280px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .about-card,
+    .journey-card,
+    .contact-card {
+        padding: 23px;
+    }
+}
